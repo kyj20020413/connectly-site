@@ -93,7 +93,7 @@
 
   var N = W < 600 ? 56 : 84;
   var LINK_D = W < 600 ? 92 : 120;
-  var COLORS = ['139,108,255', '34,211,238', '255,255,255', '139,108,255', '34,211,238'];
+  var COLORS = ['255,255,255', '180,186,198', '255,255,255', '216,220,229', '142,146,155'];
   var pts = [];
   var cx = markRect.left + markRect.width / 2, cy = markRect.top + markRect.height / 2;
   var spreadX = Math.min(W * 0.46, 620), spreadY = Math.min(H * 0.40, 340);
@@ -169,7 +169,7 @@
           if (d2 > LINK_D * LINK_D) continue;
           var d = Math.sqrt(d2);
           var alpha = (1 - d / LINK_D) * 0.42 * linkIn * fadeOut;
-          ctx.strokeStyle = 'rgba(' + (k % 2 ? '34,211,238' : '139,108,255') + ',' + alpha.toFixed(3) + ')';
+          ctx.strokeStyle = 'rgba(' + (k % 2 ? '216,220,229' : '255,255,255') + ',' + alpha.toFixed(3) + ')';
           ctx.beginPath(); ctx.moveTo(a.x, a.y); ctx.lineTo(b.x, b.y); ctx.stroke();
         }
       }
